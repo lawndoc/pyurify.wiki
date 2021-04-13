@@ -6,4 +6,4 @@ Make sure that Python code conforms to PEP8 style guidelines, and don't submit c
 
 Thank you for your valuable time!
 
-- C.J.
+\- C.J.
